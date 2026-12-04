@@ -5,7 +5,7 @@
 Este es el repositorio de pruebas del equipo de trabajo, utilizado para llevar el control de las revisiones de código fuente, registros de compilación y la validación funcional de las versiones generadas en formato **APK** antes de su liberación.
 
 
-## 🔍 ¿Qué se realizó en este repositorio?
+##  ¿Qué se realizó en este repositorio?
 
 * **Revisión de código por parte del equipo de desarrollo:** Inspección de módulos, verificación de lógica, manejo de excepciones y limpieza de código previo a la generación del paquete instalable.
 * **Pruebas de instalación y ejecución (APK):** Verificación de firma, compatibilidad en dispositivos Android, permisos solicitados y arranque estable sin cierres inesperados.
@@ -21,7 +21,7 @@ Este es el repositorio de pruebas del equipo de trabajo, utilizado para llevar e
 
 ---
 
-## 👥 Integrantes del Equipo
+##  Integrantes del Equipo
 
 * **Mario García Castillo**
 * **Yanet del Carmen Miranda Xeque**
